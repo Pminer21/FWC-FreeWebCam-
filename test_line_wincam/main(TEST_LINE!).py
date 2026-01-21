@@ -9,7 +9,7 @@ class CameraApp(QtWidgets.QMainWindow):
     def __init__(self):
         super().__init__()
         self.setWindowTitle("IP Camera Viewer")
-        self.ip_address = "192.168.0.105"
+        self.ip_address = "You ip"
         self.is_streaming = False
         self.stream = None
         self.webcam = None
@@ -84,4 +84,5 @@ if __name__ == '__main__':
     camera_app = CameraApp()
     camera_app.show()
     sys.exit(app.exec_())
+
 
